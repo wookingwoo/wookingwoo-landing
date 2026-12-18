@@ -30,11 +30,12 @@ export const projects: Project[] = [
   {
     id: "jjambot",
     title: "jjambot",
-    description: "Military Information AI Chatbot and Voicebot",
-    url: "https://jjambot.wookingwoo.com/",
+    description:
+      "Military life AI chatbot on KakaoTalk and the web, answering unit meal plans, military terms, and welfare info from Ministry of National Defense open data.",
+    url: "https://jjambot.ronny.dev/",
     demoVideo: "https://youtu.be/T5CePHuNTMQ",
     githubUrl: "https://github.com/wookingwoo/jjambot",
-    thumbnail: "/images/projects/jjambot.jpg",
+    thumbnail: "/images/projects/jjambot.png",
   },
   {
     id: "smartwork",
