@@ -144,4 +144,20 @@ export const projects: Project[] = [
     thumbnail: "/images/projects/onmyway-ai.webp",
     thumbnailFit: "contain",
   },
+  {
+    id: "techgalpi-news",
+    title: "Techgalpi",
+    description:
+      "An independent Korean AI and IT news site that summarizes each story with its conditions, limits, and original sources.",
+    url: "https://techgalpi.ronny.dev/",
+    thumbnail: "/images/projects/techgalpi-news.png",
+  },
+  {
+    id: "christmas-tree",
+    title: "NOËL — A Winter Glow",
+    description:
+      "A real-time 3D Christmas tree built with Three.js WebGPU, where visitors hang letters on a shared tree or create their own to receive letters from friends.",
+    url: "https://christmas.ronny.dev/",
+    thumbnail: "/images/projects/christmas-tree.jpg",
+  },
 ];
