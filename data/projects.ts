@@ -30,11 +30,12 @@ export const projects: Project[] = [
   {
     id: "jjambot",
     title: "jjambot",
-    description: "Military Information AI Chatbot and Voicebot",
-    url: "https://jjambot.wookingwoo.com/",
+    description:
+      "Military life AI chatbot on KakaoTalk and the web, answering unit meal plans, military terms, and welfare info from Ministry of National Defense open data.",
+    url: "https://jjambot.ronny.dev/",
     demoVideo: "https://youtu.be/T5CePHuNTMQ",
     githubUrl: "https://github.com/wookingwoo/jjambot",
-    thumbnail: "/images/projects/jjambot.jpg",
+    thumbnail: "/images/projects/jjambot.png",
   },
   {
     id: "smartwork",
@@ -142,5 +143,21 @@ export const projects: Project[] = [
     demoVideo: "https://youtu.be/-e3DBmSvgQM",
     thumbnail: "/images/projects/onmyway-ai.webp",
     thumbnailFit: "contain",
+  },
+  {
+    id: "techgalpi-news",
+    title: "Techgalpi",
+    description:
+      "An independent Korean AI and IT news site that summarizes each story with its conditions, limits, and original sources.",
+    url: "https://techgalpi.ronny.dev/",
+    thumbnail: "/images/projects/techgalpi-news.png",
+  },
+  {
+    id: "christmas-tree",
+    title: "NOËL — A Winter Glow",
+    description:
+      "A real-time 3D Christmas tree built with Three.js WebGPU, where visitors hang letters on a shared tree or create their own to receive letters from friends.",
+    url: "https://christmas.ronny.dev/",
+    thumbnail: "/images/projects/christmas-tree.jpg",
   },
 ];
