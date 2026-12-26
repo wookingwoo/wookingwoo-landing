@@ -68,7 +68,7 @@ export const projects: Project[] = [
     id: "christmas-tree",
     title: "NOËL — A Winter Glow",
     description:
-      "A real-time 3D Christmas tree built with Three.js WebGPU, where visitors hang letters on a shared tree or create their own to receive letters from friends.",
+      "Hang a letter on a shared Christmas tree or create your own and invite friends to leave you a message. The scene comes to life in real time with Three.js and WebGPU.",
     url: "https://christmas.ronny.dev/",
     demoVideo: "https://www.youtube.com/watch?v=45guTc6UTE8",
     thumbnail: "/images/projects/christmas-tree.jpg",
