@@ -23,6 +23,7 @@ export default function Document() {
     return (
         <Html lang="en" suppressHydrationWarning>
             <Head>
+                <meta name="naver-site-verification" content="04d748f5b0905067aa2919a220f5e5f2156a4f68" />
                 <script dangerouslySetInnerHTML={{ __html: themeScript }} />
             </Head>
             <body>
