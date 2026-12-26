@@ -65,6 +65,25 @@ export const projects: Project[] = [
     thumbnail: "/images/projects/wkwone.jpg",
   },
   {
+    id: "christmas-tree",
+    title: "NOËL — A Winter Glow",
+    description:
+      "Hang a letter on a shared Christmas tree or create your own and invite friends to leave you a message. The scene comes to life in real time with Three.js and WebGPU.",
+    url: "https://christmas.ronny.dev/",
+    demoVideo: "https://www.youtube.com/watch?v=45guTc6UTE8",
+    thumbnail: "/images/projects/christmas-tree.jpg",
+  },
+  {
+    id: "onmyway-ai",
+    title: "OnMyWay AI",
+    description:
+      "An in-car assistant for Pleos Connect that plans errands around deadlines and updates the trip when a stop takes longer than expected.",
+    url: "https://github.com/wookingwoo/onmyway-ai#readme",
+    demoVideo: "https://youtu.be/-e3DBmSvgQM",
+    thumbnail: "/images/projects/onmyway-ai.webp",
+    thumbnailFit: "contain",
+  },
+  {
     id: "blockchain-simulator",
     title: "Blockchain Simulator",
     description:
@@ -135,29 +154,11 @@ export const projects: Project[] = [
     thumbnail: "/images/projects/pi.jpg",
   },
   {
-    id: "onmyway-ai",
-    title: "OnMyWay AI",
-    description:
-      "An in-car assistant for Pleos Connect that plans errands around deadlines and updates the trip when a stop takes longer than expected.",
-    url: "https://github.com/wookingwoo/onmyway-ai#readme",
-    demoVideo: "https://youtu.be/-e3DBmSvgQM",
-    thumbnail: "/images/projects/onmyway-ai.webp",
-    thumbnailFit: "contain",
-  },
-  {
     id: "techgalpi-news",
     title: "Techgalpi",
     description:
       "An independent Korean AI and IT news site that summarizes each story with its conditions, limits, and original sources.",
     url: "https://techgalpi.ronny.dev/",
     thumbnail: "/images/projects/techgalpi-news.png",
-  },
-  {
-    id: "christmas-tree",
-    title: "NOËL — A Winter Glow",
-    description:
-      "A real-time 3D Christmas tree built with Three.js WebGPU, where visitors hang letters on a shared tree or create their own to receive letters from friends.",
-    url: "https://christmas.ronny.dev/",
-    thumbnail: "/images/projects/christmas-tree.jpg",
   },
 ];
