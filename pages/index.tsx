@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import Layout from '../components/Layout';
 import ProjectCard from '../components/ProjectCard';
 import TechStack from '../components/TechStack';
+import VideoPlayer from '../components/VideoPlayer';
 import { projects } from '../data/projects';
 import { techCategories } from '../data/techStack';
 import { travelLocations } from '../data/travelLocations';
@@ -126,6 +127,25 @@ const Home = () => {
                             <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
                         </svg>
                     </motion.a>
+                </div>
+            </section>
+
+            {/* Tech Recap Section */}
+            <section id="tech-recap" className="py-24">
+                <div className="container mx-auto px-4">
+                    <motion.div className="mb-10 text-center" {...reveal}>
+                        <h2 className="section-title">2026 Ronny Tech Recap</h2>
+                        <p className="section-lead text-balance">
+                            It was a big year for tech, so I put it all into one video.
+                        </p>
+                    </motion.div>
+                    <motion.div className="mx-auto max-w-2xl" {...reveal}>
+                        <VideoPlayer
+                            videoId="APBWJY10abw"
+                            title="2026 Ronny Tech Recap"
+                            thumbnail="/images/tech-recap/2026.jpg"
+                        />
+                    </motion.div>
                 </div>
             </section>
 
