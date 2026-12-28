@@ -139,7 +139,7 @@ const Home = () => {
                             It was a big year for tech, so I put it all into one video.
                         </p>
                     </motion.div>
-                    <motion.div className="mx-auto max-w-4xl" {...reveal}>
+                    <motion.div className="mx-auto max-w-2xl" {...reveal}>
                         <VideoPlayer
                             videoId="APBWJY10abw"
                             title="2026 Ronny Tech Recap"

@@ -39,13 +39,13 @@ const VideoPlayer = ({ videoId, title, thumbnail }: VideoPlayerProps) => {
                         src={thumbnail}
                         alt=""
                         fill
-                        sizes="(max-width: 960px) 100vw, 896px"
+                        sizes="(max-width: 736px) 100vw, 672px"
                         className="object-cover"
                     />
                     <span className="absolute inset-0 flex items-center justify-center">
-                        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-slate-950 shadow-xl shadow-black/30 transition-transform duration-200 group-hover:scale-110 md:h-20 md:w-20">
+                        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-slate-950 shadow-xl shadow-black/30 transition-transform duration-200 group-hover:scale-110">
                             <svg
-                                className="ml-1 h-7 w-7 md:h-8 md:w-8"
+                                className="ml-1 h-7 w-7"
                                 fill="currentColor"
                                 viewBox="0 0 24 24"
                                 aria-hidden="true"
