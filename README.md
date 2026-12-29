@@ -4,6 +4,7 @@ Personal portfolio website for wookingwoo, showcasing projects, technical skills
 
 ## Features
 
+- Yearly tech recap video, with the YouTube player loaded on demand
 - Portfolio project grid with thumbnails and external links
 - Personal introduction and contact links
 - Technical skills grouped by category
